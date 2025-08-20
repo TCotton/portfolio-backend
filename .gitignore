@@ -1,3 +1,5 @@
+coverage/
+*.tsbuildinfo
 # Logs
 logs
 *.log
@@ -39,6 +41,15 @@ build/Release
 
 # Dependency directories
 node_modules/
+.DS_Store
+tmp/
+dist/
+build/
+docs/
+scratchpad/*
+!scratchpad/tsconfig.json
+.direnv/
+.idea/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
@@ -67,6 +78,11 @@ web_modules/
 
 # dotenv environment variable files
 .env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.vscode/
 .env.*
 !.env.example
 
